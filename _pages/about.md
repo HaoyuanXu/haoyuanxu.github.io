@@ -28,23 +28,84 @@ You can reach me via email at <a href='mailto:xhy12309@outlook.com'>xhy12309@out
 
 # 🔥 News
 - *2026.12*: &nbsp;**PeerCredit** was accepted to **ICLR 2027**.
-- *2026.12*: &nbsp;Four papers I co-authored were accepted to **AAAI 2027**, including [ST-DAG](https://arxiv.org/abs/2612.21412) and [DIGE](https://arxiv.org/abs/2612.20878).
+- *2026.11*: &nbsp;[ST-DAG](https://arxiv.org/abs/2612.21412) and [DIGE](https://arxiv.org/abs/2612.20878) were accepted to **AAAI 2027**.
 - *2026.10*: &nbsp;Our survey on [multi-tool LLM agents](https://doi.org/10.1007/s10462-026-11700-9) was published in **Artificial Intelligence Review**. [Resources](https://github.com/HaoyuanXu/awesome-multi-tool-agents)
 - *2026.03*: &nbsp;Started my PhD at **Harbin Institute of Technology**.
 
 
 # 📝 Publications 
 
-- **PeerCredit: Cross-Prompt Token Credit Assignment for Reinforcement Learning with Verifiable Rewards**  
-  Accepted to **ICLR 2027**.
+<div class='paper-box'>
+  <div class='paper-box-image'>
+    <div>
+      <div class="badge">ICLR 2027</div>
+      <a href="https://openreview.net/forum?id=jZiREwABsq">
+        <img src='images/peercredit-iclr2027.jpg' alt="PeerCredit: Cross-Prompt Token Credit Assignment for Reinforcement Learning with Verifiable Rewards first-page preview" width="100%" loading="lazy">
+      </a>
+    </div>
+  </div>
+  <div class='paper-box-text' markdown="1">
 
-- [ST-DAG: Verified State-Transition DAG for Efficient Agentic Reinforcement Learning Rollouts](https://arxiv.org/abs/2612.21412)  
-  **Haoyuan Xu**, Xinyan Ma, Xiaohan Wang, Chang Li, Rongchuan Mu, Jiajun Chai, Wei Lin, Ming Liu, and Bing Qin  
-  Accepted to **AAAI 2027**.
+[PeerCredit: Cross-Prompt Token Credit Assignment for Reinforcement Learning with Verifiable Rewards](https://openreview.net/forum?id=jZiREwABsq)
 
-- [DIGE: Granularity-Decoupled On-Policy Distillation for Reasoning Tasks](https://arxiv.org/abs/2612.20878)  
-  Rongchuan Mu, Zexin Wang, Qianyu Wang, Jiafeng Liang, **Haoyuan Xu**, Zhenyu Hu, Zhihao Zhu, Yaqi Li, Chenxing Li, Liqun Liu, and Ming Liu  
-  Accepted to **AAAI 2027**.
+**Haoyuan Xu**, Xinyan Ma, Xiaohan Wang, Runxuan Liu, Jiajun Chai, Peilun Zhou, Zhenlin Wei, Guojun Yin, Wei Lin, Ming Liu, and Bing Qin
+
+*ICLR 2027* (accepted).
+
+Uses reward information across prompts to assign token-level credit in unsuccessful responses.
+
+[OpenReview](https://openreview.net/forum?id=jZiREwABsq)
+
+</div>
+</div>
+
+<div class='paper-box'>
+  <div class='paper-box-image'>
+    <div>
+      <div class="badge">AAAI 2027</div>
+      <a href="https://arxiv.org/abs/2612.21412">
+        <img src='images/stdag-aaai2027.jpg' alt="ST-DAG: Verified State-Transition DAG for Efficient Agentic Reinforcement Learning Rollouts first-page preview" width="100%" loading="lazy">
+      </a>
+    </div>
+  </div>
+  <div class='paper-box-text' markdown="1">
+
+[ST-DAG: Verified State-Transition DAG for Efficient Agentic Reinforcement Learning Rollouts](https://arxiv.org/abs/2612.21412)
+
+**Haoyuan Xu**, Xinyan Ma, Xiaohan Wang, Chang Li, Rongchuan Mu, Jiajun Chai, Wei Lin, Ming Liu, and Bing Qin
+
+*AAAI 2027* (accepted).
+
+Reuses verified state transitions to accelerate stateful tool calls across agentic reinforcement learning rollouts.
+
+[Paper](https://arxiv.org/abs/2612.21412)
+
+</div>
+</div>
+
+<div class='paper-box'>
+  <div class='paper-box-image'>
+    <div>
+      <div class="badge">AAAI 2027</div>
+      <a href="https://arxiv.org/abs/2612.20878">
+        <img src='images/dige-aaai2027.jpg' alt="DIGE: Granularity-Decoupled On-Policy Distillation for Reasoning Tasks first-page preview" width="100%" loading="lazy">
+      </a>
+    </div>
+  </div>
+  <div class='paper-box-text' markdown="1">
+
+[DIGE: Granularity-Decoupled On-Policy Distillation for Reasoning Tasks](https://arxiv.org/abs/2612.20878)
+
+Rongchuan Mu, Zexin Wang, Qianyu Wang, Jiafeng Liang, **Haoyuan Xu**, Zhenyu Hu, Zhihao Zhu, Yaqi Li, Chenxing Li, Liqun Liu, and Ming Liu
+
+*AAAI 2027* (accepted).
+
+Combines token-level imitation with step-level credit assignment for reasoning tasks.
+
+[Paper](https://arxiv.org/abs/2612.20878)
+
+</div>
+</div>
 
 <div class='paper-box'>
   <div class='paper-box-image'>
