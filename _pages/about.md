@@ -27,7 +27,7 @@ You can reach me via email at <a href='mailto:xhy12309@outlook.com'>xhy12309@out
 
 
 # 🔥 News
-- *2026.12*: &nbsp;**PeerCredit** was accepted to **ICLR 2027**.
+- *2026.12*: &nbsp;[PeerCredit](https://openreview.net/forum?id=jZiREwABsq) was accepted to **ICLR 2027**.
 - *2026.11*: &nbsp;[ST-DAG](https://arxiv.org/abs/2612.21412) and [DIGE](https://arxiv.org/abs/2612.20878) were accepted to **AAAI 2027**.
 - *2026.10*: &nbsp;Our survey on [multi-tool LLM agents](https://doi.org/10.1007/s10462-026-11700-9) was published in **Artificial Intelligence Review**. [Resources](https://github.com/HaoyuanXu/awesome-multi-tool-agents)
 - *2026.03*: &nbsp;Started my PhD at **Harbin Institute of Technology**.
@@ -40,7 +40,7 @@ You can reach me via email at <a href='mailto:xhy12309@outlook.com'>xhy12309@out
     <div>
       <div class="badge">ICLR 2027</div>
       <a href="https://openreview.net/forum?id=jZiREwABsq">
-        <img src='images/peercredit-iclr2027.jpg' alt="PeerCredit: Cross-Prompt Token Credit Assignment for Reinforcement Learning with Verifiable Rewards first-page preview" width="100%" loading="lazy">
+        <img src='images/peercredit-main.jpg' alt="PeerCredit: Cross-Prompt Token Credit Assignment for Reinforcement Learning with Verifiable Rewards main figure thumbnail" width="100%" loading="lazy">
       </a>
     </div>
   </div>
@@ -64,7 +64,7 @@ Uses reward information across prompts to assign token-level credit in unsuccess
     <div>
       <div class="badge">AAAI 2027</div>
       <a href="https://arxiv.org/abs/2612.21412">
-        <img src='images/stdag-aaai2027.jpg' alt="ST-DAG: Verified State-Transition DAG for Efficient Agentic Reinforcement Learning Rollouts first-page preview" width="100%" loading="lazy">
+        <img src='images/stdag-main.jpg' alt="ST-DAG: Verified State-Transition DAG for Efficient Agentic Reinforcement Learning Rollouts main figure thumbnail" width="100%" loading="lazy">
       </a>
     </div>
   </div>
@@ -88,7 +88,7 @@ Reuses verified state transitions to accelerate stateful tool calls across agent
     <div>
       <div class="badge">AAAI 2027</div>
       <a href="https://arxiv.org/abs/2612.20878">
-        <img src='images/dige-aaai2027.jpg' alt="DIGE: Granularity-Decoupled On-Policy Distillation for Reasoning Tasks first-page preview" width="100%" loading="lazy">
+        <img src='images/dige-main.jpg' alt="DIGE: Granularity-Decoupled On-Policy Distillation for Reasoning Tasks main figure thumbnail" width="100%" loading="lazy">
       </a>
     </div>
   </div>
