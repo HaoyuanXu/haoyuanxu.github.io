@@ -40,7 +40,7 @@ You can reach me via email at <a href='mailto:xhy12309@outlook.com'>xhy12309@out
     <div>
       <div class="badge">ICLR 2027</div>
       <a href="https://openreview.net/forum?id=jZiREwABsq">
-        <img src='images/peercredit-main.jpg' alt="PeerCredit: Cross-Prompt Token Credit Assignment for Reinforcement Learning with Verifiable Rewards main figure thumbnail" width="100%" loading="lazy">
+        <img src='images/peercredit-framework.jpg' alt="PeerCredit: Cross-Prompt Token Credit Assignment for Reinforcement Learning with Verifiable Rewards method overview (Figure 2)" width="100%" loading="lazy">
       </a>
     </div>
   </div>
@@ -64,7 +64,7 @@ Uses reward information across prompts to assign token-level credit in unsuccess
     <div>
       <div class="badge">AAAI 2027</div>
       <a href="https://arxiv.org/abs/2612.21412">
-        <img src='images/stdag-main.jpg' alt="ST-DAG: Verified State-Transition DAG for Efficient Agentic Reinforcement Learning Rollouts main figure thumbnail" width="100%" loading="lazy">
+        <img src='images/stdag-framework.jpg' alt="ST-DAG: Verified State-Transition DAG for Efficient Agentic Reinforcement Learning Rollouts method overview (Figure 2)" width="100%" loading="lazy">
       </a>
     </div>
   </div>
@@ -88,7 +88,7 @@ Reuses verified state transitions to accelerate stateful tool calls across agent
     <div>
       <div class="badge">AAAI 2027</div>
       <a href="https://arxiv.org/abs/2612.20878">
-        <img src='images/dige-main.jpg' alt="DIGE: Granularity-Decoupled On-Policy Distillation for Reasoning Tasks main figure thumbnail" width="100%" loading="lazy">
+        <img src='images/dige-framework.jpg' alt="DIGE: Granularity-Decoupled On-Policy Distillation for Reasoning Tasks method overview (Figure 2)" width="100%" loading="lazy">
       </a>
     </div>
   </div>
