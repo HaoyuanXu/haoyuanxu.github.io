@@ -27,11 +27,24 @@ You can reach me via email at <a href='mailto:xhy12309@outlook.com'>xhy12309@out
 
 
 # 🔥 News
+- *2026.12*: &nbsp;**PeerCredit** was accepted to **ICLR 2027**.
+- *2026.12*: &nbsp;Four papers I co-authored were accepted to **AAAI 2027**, including [ST-DAG](https://arxiv.org/abs/2612.21412) and [DIGE](https://arxiv.org/abs/2612.20878).
 - *2026.10*: &nbsp;Our survey on [multi-tool LLM agents](https://doi.org/10.1007/s10462-026-11700-9) was published in **Artificial Intelligence Review**. [Resources](https://github.com/HaoyuanXu/awesome-multi-tool-agents)
 - *2026.03*: &nbsp;Started my PhD at **Harbin Institute of Technology**.
 
 
 # 📝 Publications 
+
+- **PeerCredit: Cross-Prompt Token Credit Assignment for Reinforcement Learning with Verifiable Rewards**  
+  Accepted to **ICLR 2027**.
+
+- [ST-DAG: Verified State-Transition DAG for Efficient Agentic Reinforcement Learning Rollouts](https://arxiv.org/abs/2612.21412)  
+  **Haoyuan Xu**, Xinyan Ma, Xiaohan Wang, Chang Li, Rongchuan Mu, Jiajun Chai, Wei Lin, Ming Liu, and Bing Qin  
+  Accepted to **AAAI 2027**.
+
+- [DIGE: Granularity-Decoupled On-Policy Distillation for Reasoning Tasks](https://arxiv.org/abs/2612.20878)  
+  Rongchuan Mu, Zexin Wang, Qianyu Wang, Jiafeng Liang, **Haoyuan Xu**, Zhenyu Hu, Zhihao Zhu, Yaqi Li, Chenxing Li, Liqun Liu, and Ming Liu  
+  Accepted to **AAAI 2027**.
 
 <div class='paper-box'>
   <div class='paper-box-image'>
